@@ -1,0 +1,41 @@
+:root {
+  /* Core Brand Palette (PRD Section 7.2) */
+  --color-ink: #3B3845;
+  --color-ink-muted: #5A5666;
+  --color-primary-deep: #0A0E9A;
+  --color-primary: #3167BE;
+  --color-soft: #B4C5E3;
+  --color-soft-tint: #E5EDF8;
+  --color-bg: #F9FFF0;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F2F7EB;
+
+  /* WCAG 2.1 AA Status Tokens */
+  --color-success-bg: #DCFCE7;
+  --color-success-text: #14532D;
+  --color-success-border: #86EFAC;
+
+  --color-warning-bg: #FEF3C7;
+  --color-warning-text: #78350F;
+  --color-warning-border: #FCD34D;
+
+  --color-error-bg: #FEE2E2;
+  --color-error-text: #7F1D1D;
+  --color-error-border: #FCA5A5;
+
+  --color-info-bg: #E0ECFF;
+  --color-info-text: #0A0E9A;
+  --color-info-border: #93B4EB;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --shadow-card: 0 2px 12px -2px rgba(59, 56, 69, 0.06), 0 1px 3px rgba(10, 14, 154, 0.04);
+  --shadow-hover: 0 10px 24px -6px rgba(10, 14, 154, 0.12), 0 4px 10px -2px rgba(59, 56, 69, 0.06);
+}
