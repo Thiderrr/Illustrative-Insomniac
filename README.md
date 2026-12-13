@@ -40,3 +40,4 @@ Without Supabase environment variables set, the app runs in **Local Demo Mode** 
    ```
 4. Deploy to Netlify (configured via `netlify.toml`) and set the server environment variables (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `RESEND_API_KEY`, `ADMIN_NOTIFICATION_EMAIL`, `NETLIFY_BUILD_HOOK_URL`).
 5. Build command: `npm run build` (outputs `dist/` with pre-rendered routes, `spa.html`, `sitemap.xml`, and `robots.txt`).
+# Illustrative-Insomniac
